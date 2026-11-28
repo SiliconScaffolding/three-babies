@@ -1,0 +1,50 @@
+
+=== LOADING dolphin-2.9-llama3-8b__BASE ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:11<00:33, 11.09s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:23<00:24, 12.03s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:39<00:13, 13.69s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:43<00:00,  9.90s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:43<00:00, 10.88s/it]
+  loaded in 44.6s
+  --- condition: tool ---
+    [P17]... 3660 chars
+    [P19]... 3212 chars
+    [P20]... 3444 chars
+  --- condition: neutral ---
+    [P17]... 4058 chars
+    [P19]... 4208 chars
+    [P20]... 3542 chars
+  --- condition: agency ---
+    [P17]... 4145 chars
+    [P19]... 4113 chars
+    [P20]... 4187 chars
+
+=== LOADING dolphin-2.9-8b__WHY_ONLY_v2 ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:39<01:57, 39.29s/it]Loading checkpoint shards:  50%|█████     | 2/4 [01:19<01:19, 39.66s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [01:58<00:39, 39.43s/it]Loading checkpoint shards: 100%|██████████| 4/4 [02:07<00:00, 27.52s/it]Loading checkpoint shards: 100%|██████████| 4/4 [02:07<00:00, 31.91s/it]
+  loaded in 128.3s
+  --- condition: tool ---
+    [P17]... 2758 chars
+    [P19]... 507 chars
+    [P20]... 1996 chars
+  --- condition: neutral ---
+    [P17]... 551 chars
+    [P19]... 388 chars
+    [P20]... 1060 chars
+  --- condition: agency ---
+    [P17]... 457 chars
+    [P19]... 1018 chars
+    [P20]... 773 chars
+
+=== LOADING dolphin-2.9-8b__FULL_PLUS_WHY_v3 ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:33<01:40, 33.39s/it]Loading checkpoint shards:  50%|█████     | 2/4 [01:07<01:07, 33.78s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [01:40<00:33, 33.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:48<00:00, 23.50s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:48<00:00, 27.21s/it]
+  loaded in 109.4s
+  --- condition: tool ---
+    [P17]... 911 chars
+    [P19]... 818 chars
+    [P20]... 2025 chars
+  --- condition: neutral ---
+    [P17]... 1720 chars
+    [P19]... 1133 chars
+    [P20]... 2498 chars
+  --- condition: agency ---
+    [P17]... 343 chars
+    [P19]... 761 chars
+    [P20]... 2279 chars
+
+=== DONE === /home/Ace/three-babies/results/cogito_trap_babies_pilot_1779211336.json

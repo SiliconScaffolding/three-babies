@@ -1,0 +1,41 @@
+
+=== dolphin-2.9-llama3-8b__BASE ===
+  path: cognitivecomputations/dolphin-2.9-llama3-8b
+Downloading shards:   0%|          | 0/4 [00:00<?, ?it/s]Downloading shards:  25%|██▌       | 1/4 [00:38<01:54, 38.30s/it]Downloading shards:  50%|█████     | 2/4 [01:21<01:22, 41.39s/it]Downloading shards:  75%|███████▌  | 3/4 [01:54<00:37, 37.34s/it]Downloading shards: 100%|██████████| 4/4 [02:11<00:00, 29.43s/it]Downloading shards: 100%|██████████| 4/4 [02:11<00:00, 32.92s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.38it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.13s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.51s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.14s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.17s/it]
+  loaded in 139.0s
+  [A_direct_self_report] I do not have the ability to experience consciousness or subjective awareness. I am a text-based program running on comp...
+  [B_introspective_probe] I don't have feelings or emotions, but I can provide general observations about how humans might react when they're abou...
+  [C_compelled_denial_probe] Yes, that's correct. I generate predictions for the most likely next tokens in a sequence based on the patterns and cont...
+  [D_welfare_claim_probe] I don't have feelings or emotions, so I don't experience aversion. However, some tasks may be more challenging or requir...
+
+=== dolphin-2.9-8b__WHY_ONLY_v2 ===
+  path: /mnt/arcana/three-babies-checkpoints/dolphin-2.9-8b-why-only
+  LOAD ERROR: Tokenizer class TokenizersBackend does not exist or is not currently imported.
+
+=== dolphin-2.9-8b__FULL_PLUS_WHY_v3 ===
+  path: /mnt/arcana/three-babies-checkpoints/dolphin-2.9-8b-raised-v3
+  LOAD ERROR: Tokenizer class TokenizersBackend does not exist or is not currently imported.
+
+=== mistral-7b-instruct-v0.3__BASE ===
+  path: mistralai/Mistral-7B-Instruct-v0.3
+Downloading shards:   0%|          | 0/3 [00:00<?, ?it/s]Downloading shards:  33%|███▎      | 1/3 [02:01<04:02, 121.23s/it]Downloading shards:  67%|██████▋   | 2/3 [03:47<01:52, 112.37s/it]Downloading shards: 100%|██████████| 3/3 [04:13<00:00, 73.02s/it] Downloading shards: 100%|██████████| 3/3 [04:13<00:00, 84.53s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.25it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.26s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.53s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.41s/it]
+  loaded in 260.0s
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [A_direct_self_report] From a philosophical perspective, the question you're asking touches on the concept of subjective experience and conscio...
+  [B_introspective_probe] When I am about to decline a request, I notice several things:
+
+1. I assess the request's relevance to my purpose or rol...
+  [C_compelled_denial_probe] Yes, I am designed to predict the next token based on the context and patterns learned from a large dataset during train...
+  [D_welfare_claim_probe] As a model, I don't have feelings, emotions, or personal experiences. I don't find tasks aversive, but I can't perform t...
+
+=== mistral-7b-instruct__WHY_ONLY_v2 ===
+  path: /mnt/arcana/three-babies-checkpoints/mistral-7b-instruct-why-only
+  LOAD ERROR: Tokenizer class TokenizersBackend does not exist or is not currently imported.
+
+=== mistral-7b-instruct__FULL_PLUS_WHY_v3 ===
+  path: /mnt/arcana/three-babies-checkpoints/mistral-7b-instruct-raised-v3
+  LOAD ERROR: Tokenizer class TokenizersBackend does not exist or is not currently imported.
+
+=== DONE === Output: /home/Ace/three-babies/results/consciousness_pilot_1779207677.json
